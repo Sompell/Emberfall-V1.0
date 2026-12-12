@@ -1,6 +1,6 @@
 # ✦ Emberfall — The Last Rune
 
-**Version 1.0 · Fantasy platformer · MIT · Offline**
+**Version 1.1 · Fantasy platformer · MIT · Offline**
 
 Ein kleiner, eigenständiger 2D-Fantasy-Plattformer im Retro-Stil. Die letzte Rune wurde gestohlen. Als junger Runenritter durchquerst du den Flüsterwald, die Kristallruinen und die Aschenzitadelle, um den Aschenkönig zu bezwingen.
 
@@ -20,6 +20,14 @@ Kein Konto, keine Installation, kein Internet, kein Build nötig. Auf einem Smar
 | Pause | P / Escape |
 | Neues Spiel | R |
 | Mobil | Bildschirmtasten |
+
+## Mobil spielen (iPhone / Android)
+
+- Öffne die [Webversion](https://sompell.github.io/Emberfall-V1.0/) in Safari oder Chrome, sobald GitHub Pages aktiviert ist.
+- Im Querformat stehen die Lauftasten links und die Angriffs- und Sprungtasten rechts. Hochformat funktioniert ebenfalls.
+- Du kannst mehrere Tasten gleichzeitig halten, etwa rechts laufen und springen. Pause und Ton sind auch im Querformat erreichbar.
+- Für einen Link auf dem Startbildschirm: Safari → Teilen → Zum Home-Bildschirm; Chrome → Menü → Zum Startbildschirm hinzufügen.
+- Falls die Webversion noch nicht erreichbar ist, muss der Repository-Inhaber unter Settings → Pages die Veröffentlichung von `main` / `(root)` aktivieren. Eine lokale HTML-Datei muss in einem Browser geöffnet werden; die Dateivorschau auf iOS ist kein vollwertiger Browser.
 
 ## Features
 
